@@ -14,6 +14,9 @@ Lately (2026), I’ve been especially interested in AI-assisted software develop
 
 ## Featured Projects
 
+- [Visual Relay](https://github.com/Nicholas-Westby/visual-relay)
+  A GUI for agentic software engineering. Optimized for correctness, cost, and clarity.
+
 - [AI Sorcery](https://github.com/ai-sorcery/ai-sorcery)
   Open-source AI workflow skills and tools based on real-world experience processing large volumes of unstructured data with LLM-assisted scoring, enrichment, dynamic query generation, chat, RAG-style workflows, and self-improvement loops.
 
