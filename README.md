@@ -26,7 +26,7 @@ Lately (2026), I’ve been especially interested in AI-assisted software develop
 - [Dompiler](https://github.com/Nicholas-Westby/dompiler)
   A vanilla JavaScript templating library.
 
-- [Formulate](https://github.com/rhythmagency/formulate)
+- [Formulate](https://github.com/Nicholas-Westby/formulate)
   An open-source form builder for Umbraco that lets non-developers create and manage forms.
 
 - Flicksee
